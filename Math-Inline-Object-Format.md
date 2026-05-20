@@ -1,3 +1,5 @@
+> **Disclaimer:** This document is UNOFFICIAL. It is neither related to nor endorsed by Microsoft in any way. Use this document at your own risk.
+
 # Math Inline Object Format
 
 This document specifies the on-disk representation of OneNote inline math objects as
