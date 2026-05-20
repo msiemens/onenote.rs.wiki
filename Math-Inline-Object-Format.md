@@ -1,4 +1,4 @@
-> **Disclaimer:** This document is UNOFFICIAL. It is neither related to nor endorsed by Microsoft in any way. Use this document at your own risk.
+> ℹ️ **Disclaimer:** This document is UNOFFICIAL. It is neither related to nor endorsed by Microsoft in any way. Use this document at your own risk.
 
 # Math Inline Object Format
 
